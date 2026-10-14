@@ -60,6 +60,6 @@
 		}
 	},
 	"plugin_folder": "ScriptTabs{{version=script_tabs}}",
-	"post_script": "res://addons/script_tabs/export_ignore/pre_post_export.gd",
-	"pre_script": "res://addons/script_tabs/export_ignore/pre_post_export.gd"
+	"post_script": "",
+	"pre_script": ""
 }
