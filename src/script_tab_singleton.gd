@@ -57,6 +57,7 @@ var _plugin_initialized:=false
 
 # editor
 var script_editor_tab_container:TabContainer
+var _tab_container_restore:= {} # its collapsed properties' originals, 4.8+
 #
 
 var script_list_context_menu:ScriptListContextMenu
@@ -129,8 +130,9 @@ func _exit_tree() -> void:
 	for t in tab_containers:
 		t.clean_up()
 	
-	script_editor_tab_container.show()
-	main_split_container.queue_free()
+	_restore_editor_tab_container()
+	if is_instance_valid(main_split_container):
+		main_split_container.queue_free()
 
 
 func _on_editor_node_ref_ready():
@@ -141,7 +143,7 @@ func _on_editor_node_ref_ready():
 	unselected_split_stylebox.bg_color = theme.get_color(&"disabled_bg_color", &"Editor")
 	
 	script_editor_tab_container = EditorNodeRef.get_node_ref(EditorNodeRef.Nodes.SCRIPT_EDITOR_TAB_CONTAINER)
-	script_editor_tab_container.hide()
+	_conceal_editor_tab_container()
 	
 	#var side_bar = EditorNodeRef.get_node_ref(EditorNodeRef.Nodes.SCRIPT_EDITOR_SIDEBAR_V_SPLIT)
 	script_list_manager = ScriptListManager.get_instance()
@@ -156,6 +158,34 @@ func _on_editor_node_ref_ready():
 	script_tab_par.move_child(main_split_container, 0)
 	
 	ScriptListManager.call_on_ready(_deferred_init)
+
+## 4.8 defers caret scrolling and history saves until the CodeTextEditor is visible in the tree,
+## and it stays in the engine's container, so collapse the container there instead of hiding it.
+func _conceal_editor_tab_container() -> void:
+	if Engine.get_version_info().hex < 0x040800:
+		script_editor_tab_container.hide()
+		return
+	var tc = script_editor_tab_container
+	_tab_container_restore = {
+		"tabs_visible": tc.tabs_visible,
+		"custom_minimum_size": tc.custom_minimum_size,
+		"size_flags_vertical": tc.size_flags_vertical,
+		"clip_contents": tc.clip_contents,
+	}
+	tc.tabs_visible = false
+	tc.add_theme_stylebox_override(&"panel", StyleBoxEmpty.new())
+	tc.custom_minimum_size = Vector2.ZERO
+	tc.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	tc.clip_contents = true # 0 px tall: nothing drawn, no input
+
+func _restore_editor_tab_container() -> void:
+	if not is_instance_valid(script_editor_tab_container):
+		return
+	for property in _tab_container_restore:
+		script_editor_tab_container.set(property, _tab_container_restore[property])
+	if not _tab_container_restore.is_empty():
+		script_editor_tab_container.remove_theme_stylebox_override(&"panel")
+	script_editor_tab_container.show()
 
 #region Init
 
