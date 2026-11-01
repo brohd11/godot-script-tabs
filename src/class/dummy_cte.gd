@@ -29,13 +29,6 @@ func set_active(state:bool):
 	UtilsLocal.ensure_connect(code_edit.text_changed, _on_text_changed, state) # using code comp request seems better
 	UtilsLocal.ensure_connect(timer.timeout, _on_code_complete_timeout, state)
 
-## Needs to be called after moving to, or before moving from
-func set_side_panel_button_vis(vis:bool, first_tab:=true):
-	if first_tab:
-		vis = true
-	if get_child_count() > 0:
-		get_child(1).get_child(0).visible = vis
-
 func _on_code_completion_requested():
 	timer.start()
 

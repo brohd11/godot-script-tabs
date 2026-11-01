@@ -58,7 +58,10 @@ func _initialize():
 	_initialized = true
 	if editor_type == EditorType.EDITOR_HELP:
 		rich_text = script_editor.get_child(0)
-		bottom_panel = script_editor.get_child(2)
+		# 4.8 dropped the docs status bar along with its files panel toggle.
+		for c in script_editor.get_children():
+			if c.get_class() == "HBoxContainer": # exact: FindBar is an HBoxContainer too
+				bottom_panel = c
 	else:
 		if editor_type == EditorType.SCRIPT_EDITOR:
 			_create_vsplit()
@@ -213,11 +216,22 @@ func set_doc_style_box(active:bool):
 		if is_instance_valid(_stylebox_doc):
 			rich_text.add_theme_stylebox_override(&"normal", _stylebox_doc)
 
+## The status bar's files panel toggle, matched by its handler: 4.8 moved it to the menu bar, and
+## child 0 of the status bar became the error label.
 func _get_hide_sidebar_button():
-	if is_instance_valid(bottom_panel):
-		return bottom_panel.get_child(0)
+	if not is_instance_valid(bottom_panel):
+		return null
+	for c in bottom_panel.get_children():
+		if not c is Button:
+			continue
+		for data in c.get_signal_connection_list(&"pressed"):
+			if String((data.callable as Callable).get_method()).ends_with("::_toggle_files_pressed"):
+				return c
+	return null
 
 func _set_bottom_panel_size(active:bool):
+	if not is_instance_valid(bottom_panel):
+		return
 	if active:
 		bottom_panel.custom_minimum_size.y = bottom_panel_min_size
 	else:
