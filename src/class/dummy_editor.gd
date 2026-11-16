@@ -1,6 +1,7 @@
 extends VBoxContainer
 
 const UtilsRemote = preload("res://addons/script_tabs/src/utils/utils_remote.gd")
+#! gdp-strip-cast ScriptListManager
 const ScriptListManager = UtilsRemote.ScriptListManager
 const SLKeys = ScriptListManager.Keys
 

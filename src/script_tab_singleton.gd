@@ -4,6 +4,7 @@ extends "res://addons/_lib/singleton/src/singleton_ref_count.gd" #! ext Singleto
 
 const UtilsRemote = preload("res://addons/script_tabs/src/utils/utils_remote.gd")
 const UFile = UtilsRemote.UFile
+#! gdp-strip-cast ScriptListManager
 const ScriptListManager = UtilsRemote.ScriptListManager
 const SLKeys = ScriptListManager.Keys
 const SplitWrapper = UtilsRemote.SplitWrapper
@@ -22,6 +23,7 @@ const FileSystemContextMenu = preload("res://addons/script_tabs/src/editor_plugi
 
 #region SingletonAPI
 
+#! gdp-strip-cast PE_STRIP_CAST_SCRIPT
 const PE_STRIP_CAST_SCRIPT = preload("res://addons/script_tabs/src/script_tab_singleton.gd")
 static func get_singleton_name() -> String:
 	return "ScriptTabSingleton"
