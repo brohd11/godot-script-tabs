@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="script_tabs.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     inkscape:document-units="px"
+     inkscape:pageopacity="0"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.25"
+     inkscape:cx="30.307692"
+     inkscape:cy="69.538462"
+     inkscape:window-width="1408"
+     inkscape:window-height="823"
+     inkscape:window-x="0"
+     inkscape:window-y="229"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer-tabs" />
+  <g
+     id="layer-frame"
+     inkscape:groupmode="layer"
+     inkscape:label="Frame">
+    <rect
+       id="frame"
+       inkscape:label="frame"
+       x="4"
+       y="4"
+       width="120"
+       height="120"
+       rx="10"
+       fill="#14171c"
+       style="fill:#000000;fill-opacity:1" />
+  </g>
+  <g
+     id="layer-L"
+     inkscape:groupmode="layer"
+     inkscape:label="Left Doc">
+    <rect
+       id="L-bg"
+       inkscape:label="L-bg"
+       x="8"
+       y="8"
+       width="53"
+       height="112"
+       rx="3"
+       fill="#262b34" />
+    <rect
+       id="L5-cmt-12"
+       inkscape:label="Code-8"
+       x="12"
+       y="100"
+       width="34"
+       height="9"
+       rx="3"
+       fill="#cdcfd2"
+       fill-opacity="0.5" />
+    <rect
+       id="L4-text-28"
+       inkscape:label="Code-7"
+       x="28"
+       y="83"
+       width="20"
+       height="9"
+       rx="3"
+       fill="#cdcfd2" />
+    <rect
+       id="L3-num-37"
+       inkscape:label="Code-6"
+       x="37"
+       y="66"
+       width="10"
+       height="9"
+       rx="3"
+       fill="#a1ffe0" />
+    <rect
+       id="L3-cf-20"
+       inkscape:label="Code-5"
+       x="20"
+       y="66"
+       width="14"
+       height="9"
+       rx="3"
+       fill="#ff8ccc" />
+    <rect
+       id="L2-str-33"
+       inkscape:label="Code-4"
+       x="33"
+       y="49"
+       width="22"
+       height="9"
+       rx="3"
+       fill="#ffeda1" />
+    <rect
+       id="L2-kw-20"
+       inkscape:label="Code-3"
+       x="20"
+       y="49"
+       width="10"
+       height="9"
+       rx="3"
+       fill="#ff7085" />
+    <rect
+       id="L1-fn-27"
+       inkscape:label="Code-2"
+       x="27"
+       y="32"
+       width="24"
+       height="9"
+       rx="3"
+       fill="#57b3ff" />
+    <rect
+       id="L1-kw-12"
+       inkscape:label="Code-1"
+       x="12"
+       y="32"
+       width="12"
+       height="9"
+       rx="3"
+       fill="#ff7085" />
+  </g>
+  <g
+     id="layer-R"
+     inkscape:groupmode="layer"
+     inkscape:label="Right Doc">
+    <rect
+       id="R-bg"
+       inkscape:label="R-bg"
+       x="67"
+       y="8"
+       width="53"
+       height="112"
+       rx="3"
+       fill="#262b34" />
+    <rect
+       id="R5-cmt-79"
+       inkscape:label="Code-8"
+       x="79"
+       y="100"
+       width="28"
+       height="9"
+       rx="3"
+       fill="#cdcfd2"
+       fill-opacity="0.5" />
+    <rect
+       id="R4-fn-87"
+       inkscape:label="Code-7"
+       x="87"
+       y="83"
+       width="22"
+       height="9"
+       rx="3"
+       fill="#57b3ff" />
+    <rect
+       id="R3-type-92"
+       inkscape:label="Code-6"
+       x="92"
+       y="66"
+       width="20"
+       height="9"
+       rx="3"
+       fill="#42ffc2" />
+    <rect
+       id="R3-cf-79"
+       inkscape:label="Code-5"
+       x="79"
+       y="66"
+       width="10"
+       height="9"
+       rx="3"
+       fill="#ff8ccc" />
+    <rect
+       id="R2-fn-86"
+       inkscape:label="Code-4"
+       x="86"
+       y="49"
+       width="24"
+       height="9"
+       rx="3"
+       fill="#57b3ff" />
+    <rect
+       id="R2-kw-71"
+       inkscape:label="Code-3"
+       x="71"
+       y="49"
+       width="12"
+       height="9"
+       rx="3"
+       fill="#ff7085" />
+    <rect
+       id="R1-type-90"
+       inkscape:label="Code-2"
+       x="90"
+       y="32"
+       width="22"
+       height="9"
+       rx="3"
+       fill="#42ffc2" />
+    <rect
+       id="R1-ann-71"
+       inkscape:label="Code-1"
+       x="71"
+       y="32"
+       width="16"
+       height="9"
+       rx="3"
+       fill="#ffb373" />
+  </g>
+  <g
+     id="layer-divider"
+     inkscape:groupmode="layer"
+     inkscape:label="Divider"
+     style="display:none">
+    <rect
+       id="divider"
+       inkscape:label="divider"
+       x="63"
+       y="8"
+       width="2"
+       height="112"
+       rx="1"
+       fill="#3b4352" />
+  </g>
+  <g
+     id="layer-tabs"
+     inkscape:groupmode="layer"
+     inkscape:label="Tabs">
+    <rect
+       id="tabbar-L"
+       inkscape:label="tabbar-L"
+       x="8"
+       y="8"
+       width="53"
+       height="14"
+       fill="#14171c"
+       style="display:inline;fill:#000000;fill-opacity:1" />
+    <rect
+       id="tabbar-R"
+       inkscape:label="tabbar-R"
+       x="67"
+       y="8"
+       width="53"
+       height="14"
+       fill="#14171c"
+       style="fill:#000000;fill-opacity:1" />
+    <path
+       id="tab-L-active"
+       inkscape:label="tab-L-active"
+       d="m 8,22.870285 v -11 Q 8,9.8702853 10,9.8702853 h 22 q 2,0 2,1.9999997 v 11 z"
+       fill="#262b34" />
+    <rect
+       id="tab-L-accent"
+       inkscape:label="tab-L-accent"
+       x="9"
+       y="9"
+       width="24"
+       height="2"
+       rx="1"
+       fill="#70bafa"
+       style="display:none" />
+    <path
+       id="tab-L-inactive"
+       inkscape:label="tab-L-inactive"
+       d="m 38.446076,22 v -9 q 0,-2 2,-2 h 16 q 2,0 2,2 v 9 z"
+       fill="#1c2027" />
+    <path
+       id="tab-R-inactive"
+       inkscape:label="tab-R-inactive"
+       d="m 97.133628,22 v -9 q 0,-2 2,-2 h 16.000002 q 2,0 2,2 v 9 z"
+       fill="#1c2027" />
+    <path
+       id="tab-R-active"
+       inkscape:label="tab-R-active"
+       d="m 67.0049,22.877084 v -11 q 0,-1.9999996 2,-1.9999996 h 22 q 1.999998,0 1.999998,1.9999996 v 11 z"
+       fill="#262b34" />
+    <rect
+       id="tab-R-accent"
+       inkscape:label="tab-R-accent"
+       x="90"
+       y="9"
+       width="24"
+       height="2"
+       rx="1"
+       fill="#70bafa"
+       style="display:none" />
+  </g>
+</svg>

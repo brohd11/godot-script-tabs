@@ -3,20 +3,26 @@
 Simple splittable tabs for the ScriptEditor in Godot 4.4+
 Working on Linux, Mac, Windows
 
-### **Be sure to download the zip in releases, not the repo source code.**
-**If you want to use the source code for a fork or something, see below the image for more details.**
-
 Righting click the tab or sidebar item list will show an "Open In Split" popup. You can move the selected script to an existing split or new split here.
 
 Drag to rearrange tabs between splits. Empty splits will free themselves.
 
 Open splits and tab order are saved between sessions.
 
-![Two script editors in side by side splits.](export_ignore/readme/script_tabs.png)
+## Install
 
-#### Other Code
-This project uses code from other plugins I am using. Instead of requiring the download of multiple projects, I instead package the files needed in the release zip.
+This plugin uses external dependencies packaged with [GDPackage](https://github.com/brohd11/godot-gdpackage.git),
+download the latest package from releases, it includes the required dependencies.
 
-For the source code to work, you need:
- - [EditorNodeRef](https://github.com/brohd11/Godot-Editor-Node-Ref) -> res://addons/_lib/editor_node_ref
- - [AddonLib](https://github.com/brohd11/Godot-Addon-Lib) -> res://addons/_lib/brohd
+The dependency repos can be found in the require key of [plugin.cfg](./plugin.cfg
+
+You can also use [gdaddon](https://github.com/brohd11/gdaddon) to manage the installation.
+It is a TUI package/repo manager that can install and update addons for you.
+
+In your project:
+```sh
+gdaddon install <owner/repo>
+```
+
+
+![Two script editors in side by side splits.](export_ignore/readme/script-tabs.jpg)
